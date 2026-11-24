@@ -173,13 +173,13 @@ Example log snippet:
 2024-03-18 14:32:45 - INFO - Job started at 2024-03-18T14:32:45.123456
 2024-03-18 14:32:45 - INFO - ============================================================
 2024-03-18 14:32:45 - INFO - Loading configuration...
-2024-03-18 14:32:45 - INFO - ✓ Config loaded: seed=42, window=5, version=v1
-2024-03-18 14:32:45 - INFO - ✓ Random seed set to 42
+2024-03-18 14:32:45 - INFO - Config loaded: seed=42, window=5, version=v1
+2024-03-18 14:32:45 - INFO - Random seed set to 42
 2024-03-18 14:32:45 - INFO - Loading dataset...
-2024-03-18 14:32:45 - INFO - ✓ Dataset loaded: 10000 rows
-2024-03-18 14:32:45 - INFO - ✓ Columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume']
+2024-03-18 14:32:45 - INFO - Dataset loaded: 10000 rows
+2024-03-18 14:32:45 - INFO - Columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume']
 2024-03-18 14:32:45 - INFO - Computing rolling mean with window=5...
-2024-03-18 14:32:45 - INFO - ✓ Rolling mean computed
+2024-03-18 14:32:45 - INFO - Rolling mean computed
 ```
 
 ## Key Features
